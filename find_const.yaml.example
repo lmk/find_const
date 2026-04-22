@@ -1,0 +1,28 @@
+# find_const.yaml config file example
+# Copy this file to find_const.yaml and use it
+
+# 64bit architecture
+basicTypes:
+  char: 1
+  short: 2
+  int: 4
+  long: 8
+  "long long": 8
+  float: 4
+  double: 8
+  void: 1
+  uint: 4
+  uint8_t: 1
+  uint16_t: 2
+  uint32_t: 4
+  uint64_t: 8
+  int8_t: 1
+  int16_t: 2
+  int32_t: 4
+  int64_t: 8
+  size_t: 8
+  ssize_t: 8
+
+searchPaths:
+  - /usr/include/
+  - /home/xms/src/h
